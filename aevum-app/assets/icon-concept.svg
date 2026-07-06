@@ -1,0 +1,64 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- AEVUM icon concept: the dynasty tree.
+       Canopy = generations to come. Roots = generations past (a mirror
+       of the canopy). Trunk = the life being played now.
+       Brass on ink, matching The Chronicle theme.
+       Export at 1024x1024 PNG for stores; test silhouette at 48px. -->
+  <defs>
+    <radialGradient id="ground" cx="50%" cy="42%" r="75%">
+      <stop offset="0%" stop-color="#221C13"/>
+      <stop offset="100%" stop-color="#17130E"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#ground)"/>
+
+  <!-- horizon hairline: the present moment -->
+  <line x1="180" y1="512" x2="844" y2="512" stroke="#3A3225" stroke-width="4"/>
+
+  <g stroke="#C9A25A" stroke-width="26" stroke-linecap="round" fill="none">
+    <!-- trunk: the current life -->
+    <line x1="512" y1="596" x2="512" y2="428"/>
+
+    <!-- canopy: three generations branching upward -->
+    <path d="M512 428 L512 380"/>
+    <path d="M512 428 C512 380, 420 372, 392 316"/>
+    <path d="M512 428 C512 380, 604 372, 632 316"/>
+    <path d="M392 316 C376 284, 330 278, 316 240"/>
+    <path d="M392 316 C400 276, 428 268, 436 228"/>
+    <path d="M632 316 C648 284, 694 278, 708 240"/>
+    <path d="M632 316 C624 276, 596 268, 588 228"/>
+    <path d="M512 380 C506 336, 480 328, 476 288"/>
+    <path d="M512 380 C518 336, 544 328, 548 288"/>
+
+    <!-- roots: the same tree, mirrored — the generations behind you -->
+    <g opacity="0.55" stroke-width="22">
+      <path d="M512 596 L512 644"/>
+      <path d="M512 596 C512 644, 420 652, 392 708"/>
+      <path d="M512 596 C512 644, 604 652, 632 708"/>
+      <path d="M392 708 C376 740, 330 746, 316 784"/>
+      <path d="M392 708 C400 748, 428 756, 436 796"/>
+      <path d="M632 708 C648 740, 694 746, 708 784"/>
+      <path d="M632 708 C624 748, 596 756, 588 796"/>
+      <path d="M512 644 C506 688, 480 696, 476 736"/>
+      <path d="M512 644 C518 688, 544 696, 548 736"/>
+    </g>
+  </g>
+
+  <!-- generation nodes: brass leaves on the living branches -->
+  <g fill="#C9A25A">
+    <circle cx="316" cy="240" r="17"/>
+    <circle cx="436" cy="228" r="17"/>
+    <circle cx="476" cy="288" r="14"/>
+    <circle cx="548" cy="288" r="14"/>
+    <circle cx="588" cy="228" r="17"/>
+    <circle cx="708" cy="240" r="17"/>
+  </g>
+  <!-- faded nodes below: ancestors -->
+  <g fill="#8A7141" opacity="0.55">
+    <circle cx="316" cy="784" r="15"/>
+    <circle cx="436" cy="796" r="15"/>
+    <circle cx="588" cy="796" r="15"/>
+    <circle cx="708" cy="784" r="15"/>
+  </g>
+</svg>
